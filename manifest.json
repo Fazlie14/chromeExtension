@@ -1,0 +1,12 @@
+{
+  "manifest_version": 1,
+  "name": "My Zen Extension",
+  "version": "1.0",
+  "permissions": [
+    "tabs",
+    "<all_urls>"
+  ],
+  "browser_action": {
+    "default_popup": "popup.html"
+  }
+}
